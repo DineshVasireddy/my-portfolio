@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Slick carousel overrides */
+.slick-prev:before,
+.slick-next:before {
+  color: #4f46e5; /* Indigo for arrows */
+}
+.slick-dots li button:before {
+  color: #4f46e5;
+}
